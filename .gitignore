@@ -1,0 +1,8 @@
+.cache
+build
+*.zip
+*.dblite
+*.so
+*.uid
+project/.godot
+project/android

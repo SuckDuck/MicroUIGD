@@ -1,0 +1,27 @@
+[gd_scene load_steps=6 format=3 uid="uid://d1s5k7qh6cdwf"]
+
+[ext_resource type="Texture2D" uid="uid://tvda8f6gxwph" path="res://icons.png" id="1_2c62f"]
+[ext_resource type="Script" uid="uid://dt2y424lrypjj" path="res://micro_ui.gd" id="3_d5x1h"]
+[ext_resource type="Script" uid="uid://cppvvy602ud02" path="res://micro_ui_pointer.gd" id="3_gyfs4"]
+
+[sub_resource type="SystemFont" id="SystemFont_d5x1h"]
+
+[sub_resource type="SystemFont" id="SystemFont_gyfs4"]
+
+[node name="main_scene" type="Node3D"]
+
+[node name="MicroUIPointer" type="MicroUIPointer" parent="."]
+color = Color(1, 1, 1, 1)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.39929, -0.612152, 3.18139)
+script = ExtResource("3_gyfs4")
+
+[node name="MicroUI" type="MicroUI" parent="."]
+font = SubResource("SystemFont_d5x1h")
+text_size = 10
+icons = ExtResource("1_2c62f")
+iconsQ = 7
+script = ExtResource("3_d5x1h")
+
+[node name="MicroUIKeyboard" type="MicroUIKeyboard" parent="."]
+font = SubResource("SystemFont_gyfs4")
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.50649, -6.22981, -0.443586)
